@@ -1,0 +1,11 @@
+{
+  "name": "address-email-lookup-map",
+  "description": "Address, reverse address, and reverse email lookup education with privacy limits from Lookup Plainly.",
+  "aboutUrl": "https://www.lookupplainly.com",
+  "topics": [
+    "address-lookup",
+    "reverse-email-lookup",
+    "privacy",
+    "lookupplainly"
+  ]
+}

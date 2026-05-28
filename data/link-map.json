@@ -1,0 +1,34 @@
+{
+  "website": [
+    {
+      "url": "https://www.lookupplainly.com/address-lookup",
+      "anchor": "address lookup guide on Lookup Plainly",
+      "path": "/address-lookup"
+    },
+    {
+      "url": "https://www.lookupplainly.com/reverse-address-lookup",
+      "anchor": "reverse address lookup guide on Lookup Plainly",
+      "path": "/reverse-address-lookup"
+    },
+    {
+      "url": "https://www.lookupplainly.com/reverse-email-lookup",
+      "anchor": "reverse email lookup guide on Lookup Plainly",
+      "path": "/reverse-email-lookup"
+    }
+  ],
+  "github": [
+    {
+      "url": "https://github.com/lookup-plainly/lookup-plainly-resources",
+      "anchor": "central hub"
+    },
+    {
+      "url": "https://github.com/lookup-plainly/people-search-directory-limits",
+      "anchor": "people-search-directory-limits"
+    },
+    {
+      "url": "https://github.com/lookup-plainly/phone-lookup-safety-map",
+      "anchor": "phone-lookup-safety-map"
+    }
+  ],
+  "official": []
+}
